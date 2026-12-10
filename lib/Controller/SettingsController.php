@@ -9,16 +9,37 @@
 
 namespace OCA\Registration\Controller;
 
+use OCA\Registration\AuditLog\Operation;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http;
 use OCP\AppFramework\Http\DataResponse;
 use OCP\AppFramework\Services\IAppConfig;
+use OCP\EventDispatcher\IEventDispatcher;
 use OCP\IGroup;
 use OCP\IGroupManager;
 use OCP\IL10N;
 use OCP\IRequest;
 
 class SettingsController extends Controller {
+	private const STRING_KEYS = [
+		'allowed_domains',
+		'additional_hint',
+		'email_verification_hint',
+		'username_policy_regex',
+		'registered_user_group',
+	];
+	private const BOOL_KEYS = [
+		'admin_approval_required',
+		'email_is_optional',
+		'email_is_login',
+		'show_fullname',
+		'enforce_fullname',
+		'show_phone',
+		'enforce_phone',
+		'domains_is_blocklist',
+		'show_domains',
+		'disable_email_verification',
+	];
 
 	public function __construct(
 		protected $appName,
@@ -26,6 +47,7 @@ class SettingsController extends Controller {
 		private IL10N $l10n,
 		private IAppConfig $config,
 		private IGroupManager $groupManager,
+		private IEventDispatcher $eventDispatcher,
 	) {
 		parent::__construct($appName, $request);
 	}
@@ -59,6 +81,8 @@ class SettingsController extends Controller {
 		?bool $domains_is_blocklist,
 		?bool $show_domains,
 		?bool $disable_email_verification): DataResponse {
+		$before = $this->readSettings();
+
 		// handle domains
 		if ($allowed_domains === '') {
 			$this->config->deleteAppValue('allowed_domains');
@@ -107,6 +131,7 @@ class SettingsController extends Controller {
 
 		if ($registered_user_group === null) {
 			$this->config->deleteAppValue('registered_user_group');
+			$this->logSettingsUpdated($before);
 			return new DataResponse([
 				'data' => [
 					'message' => $this->l10n->t('Saved'),
@@ -118,6 +143,7 @@ class SettingsController extends Controller {
 		$group = $this->groupManager->get($registered_user_group);
 		if ($group instanceof IGroup) {
 			$this->config->setAppValueString('registered_user_group', $registered_user_group);
+			$this->logSettingsUpdated($before);
 			return new DataResponse([
 				'data' => [
 					'message' => $this->l10n->t('Saved'),
@@ -132,5 +158,37 @@ class SettingsController extends Controller {
 			],
 			'status' => 'error',
 		], Http::STATUS_NOT_FOUND);
+	}
+
+	/**
+	 * Reads the current registration settings.
+	 *
+	 * @return array<string, string|bool>
+	 */
+	private function readSettings(): array {
+		$settings = [];
+		foreach (self::STRING_KEYS as $key) {
+			$settings[$key] = $this->config->getAppValueString($key);
+		}
+		foreach (self::BOOL_KEYS as $key) {
+			$settings[$key] = $this->config->getAppValueBool($key);
+		}
+		return $settings;
+	}
+
+	/**
+	 * Logs the names of the settings that differ from the given previous settings.
+	 *
+	 * @param array<string, string|bool> $before
+	 */
+	private function logSettingsUpdated(array $before): void {
+		$changedKeys = array_keys(array_filter(
+			$this->readSettings(),
+			static fn (string|bool $value, string $key): bool => $before[$key] !== $value,
+			ARRAY_FILTER_USE_BOTH,
+		));
+		$this->eventDispatcher->dispatchTyped(Operation::SettingsUpdated->event('Registration settings were updated: %s', [
+			'changedKeys' => implode(', ', $changedKeys),
+		]));
 	}
 }

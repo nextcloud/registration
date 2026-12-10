@@ -32,6 +32,14 @@ Release tarballs are hosted at https://github.com/nextcloud-releases/registratio
 4. User is lead to a form where they can choose their username and password
 5. New account is created and is logged in automatically
 
+## Audit log
+
+With the `admin_audit` app enabled, the following actions are written to the audit log:
+
+| Operation | Logged when |
+| --- | --- |
+| `registration.settings.updated` | An admin saved the registration settings. The names of the changed settings are logged, not their values. |
+
 ## ❓ FAQ
 
 **Q: A problem occurred sending email, please contact your administrator.**
