@@ -6,6 +6,7 @@ OC.L10N.register(
     "Continue" : "Gå vidare",
     "Back to login" : "Tilbake til innlogging",
     "Full name" : "Fult namn",
+    "Phone number" : "Telefonnummer",
     "Password" : "Passord",
     "Loading" : "Loading",
     "Create account" : "Opprett konto",
