@@ -61,7 +61,7 @@
     "Enforce phone field" : "Erzwinge Feld für die Telefonnummer",
     "User instructions" : "Benutzeranweisungen",
     "Caution: The user instructions will not be translated and will therefore be displayed as configured below for all users regardless of their actual language." : "Achtung: Die Benutzeranweisungen werden nicht übersetzt und daher für alle Benutzer unabhängig von ihrer tatsächlichen Sprache wie unten konfiguriert angezeigt.",
-    "Registration form instructions" : "Anleitung zum Anmeldeformular",
+    "Registration form instructions" : "Hinweise für das Registrierungsformular",
     "A short message that is shown to the user in the registration process." : "Eine kurze Nachricht, die dem Benutzer während des Registrierungsvorgangs angezeigt wird.",
     "Add additional user instructions (e.g. for choosing their login name). If configured the text is displayed in the account creation step of the registration process." : "Ergänze zusätzliche Benutzeranweisungen (z. B. zur Wahl des Anmeldenamens). Wenn konfiguriert, wird der Text im Schritt \"Kontoerstellung\" des Registrierungsvorgangs angezeigt.",
     "Verification email instructions" : "Anweisungen für die Verifizierungs-E-Mail",
