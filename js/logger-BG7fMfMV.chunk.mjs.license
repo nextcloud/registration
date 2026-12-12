@@ -45,7 +45,7 @@ This file is generated from multiple sources. Included packages:
 	- version: 9.15.0
 	- license: AGPL-3.0-or-later
 - @vitejs/plugin-vue
-	- version: 6.0.8
+	- version: 6.1.1
 	- license: MIT
 - @vue/reactivity
 	- version: 3.5.47
@@ -60,7 +60,7 @@ This file is generated from multiple sources. Included packages:
 	- version: 3.5.47
 	- license: MIT
 - axios
-	- version: 1.20.0
+	- version: 1.22.0
 	- license: MIT
 - debounce
 	- version: 4.0.0
@@ -72,10 +72,10 @@ This file is generated from multiple sources. Included packages:
 	- version: 1.0.3
 	- license: MIT
 - semver
-	- version: 7.8.5
+	- version: 7.8.6
 	- license: ISC
 - vite
-	- version: 7.3.6
+	- version: 7.3.8
 	- license: MIT
 - vite-plugin-node-polyfills
 	- version: 0.28.0
