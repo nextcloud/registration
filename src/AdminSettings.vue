@@ -181,9 +181,6 @@ import NcSelect from '@nextcloud/vue/components/NcSelect'
 import NcSettingsSection from '@nextcloud/vue/components/NcSettingsSection'
 import NcTextField from '@nextcloud/vue/components/NcTextField'
 
-// Styles
-import '@nextcloud/dialogs/style.css'
-
 type Group = {
 	id: string
 	displayname: string
