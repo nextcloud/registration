@@ -17,6 +17,7 @@ OC.L10N.register(
     "Click the button below to continue." : "إضغط على الزّرّ التالي للمتابعة.",
     "Verification code: %s" : "رمز التفعيل: %s",
     "Continue registration" : "متابعة التسجيل",
+    "New user \"%1$s\" has created an account on %2$s" : "أنشأ المستخدم الجديد \"%1$s\" حسابًا على %2$s",
     "New user registered" : "تمّ تسجيل مستخدم جديد",
     "no email address given" : "لم يتم إعطاء أيّ عنوان إيميل",
     "\"%1$s\" (%2$s) registered a new account on %3$s." : "\"%1$s\" (%2$s) سجّل مستخدماً جديداً في %3$s.",

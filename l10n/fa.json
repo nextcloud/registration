@@ -15,6 +15,7 @@
     "Click the button below to continue." : "برای ادامه روی دکمه زیر کلیک کنید.",
     "Verification code: %s" : "کد تأیید: %s",
     "Continue registration" : "ادامه ثبت‌نام",
+    "New user \"%1$s\" has created an account on %2$s" : "کاربر جدید \"%1$s\" یک حساب در %2$s ایجاد کرده است",
     "New user registered" : "کاربر جدید ثبت‌نام کرد",
     "no email address given" : "آدرس ایمیلی داده نشده است",
     "\"%1$s\" (%2$s) registered a new account on %3$s." : "\"%1$s\" (%2$s) یک حساب کاربری جدید در %3$s ثبت‌نام کرد.",
