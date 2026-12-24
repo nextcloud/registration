@@ -5,6 +5,7 @@ OC.L10N.register(
     "Register" : "Cofrestru",
     "Email" : "E-bost",
     "Full name" : "Enw llawn",
+    "Phone number" : "Rhif ffôn",
     "Password" : "Cyfrinair",
     "Loading" : "Llwytho",
     "Create account" : "Creu cyfrif"

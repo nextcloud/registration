@@ -5,6 +5,7 @@ OC.L10N.register(
     "Registration" : "Registréierung",
     "Email" : "Email",
     "Continue" : "Weider",
+    "Phone number" : "Telefonsnummer",
     "Password" : "Passwuert",
     "Loading" : "Loading",
     "Create account" : "Kont uleeën",

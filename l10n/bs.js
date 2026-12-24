@@ -4,6 +4,7 @@ OC.L10N.register(
     "Saved" : "Spremljeno",
     "Email" : "E-pošta",
     "Continue" : "Nastavi",
+    "Phone number" : "Broj telefona",
     "Password" : "Lozinka",
     "Loading" : "Loading",
     "Create account" : "Kreiraj račun"
