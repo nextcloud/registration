@@ -68,7 +68,7 @@ OC.L10N.register(
     "Add additional user instructions (e.g. for choosing their login name). If configured the text is displayed in the account creation step of the registration process." : "Afegiu instruccions d'usuari addicionals (per exemple, per triar el seu nom d'inici de sessió). Si es configura el text es mostren en el pas de creació de comptes del procés de registre.",
     "Verification email instructions" : "Instruccions del correu electrònic de verificació",
     "A short message that is shown to the user in the verification email." : "Un breu missatge que es mostra a l'usuari en el correu electrònic de verificació.",
-    "Add additional user instructions (e.g. for choosing their login name). If configured the text is embedded in the verification-email." : "Afegiu instruccions d'usuari addicionals (per exemple, per triar el seu nom d'inici de sessió). Si està configurat, el text s' incrusta en el correu electrònic de verificació.",
+    "Add additional user instructions (e.g. for choosing their login name). If configured the text is embedded in the verification-email." : "Afegiu instruccions addicionals per als usuaris (per exemple, per triar el nom d'inici de sessió). Si configureu aquest text, s'inclourà en el correu electrònic de verificació.",
     "Please create your username following the scheme " : "Creeu el vostre nom d'usuari seguint l'esquema ",
     "Email (optional)" : "Correu electrònic (opcional)",
     "Email" : "Correu",

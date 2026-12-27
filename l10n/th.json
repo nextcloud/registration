@@ -1,6 +1,8 @@
 { "translations": {
     "Saved" : "บันทึกแล้ว",
     "Register" : "ลงทะเบียน",
+    "Select group" : "เลือกกลุ่ม",
+    "User instructions" : "คำแนะนำผู้ใช้",
     "Email" : "อีเมล",
     "Continue" : "ดำเนินการต่อ",
     "Back to login" : "กลับสู่หน้าเข้าสู่ระบบ",
