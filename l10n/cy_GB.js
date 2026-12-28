@@ -4,6 +4,7 @@ OC.L10N.register(
     "Saved" : "Wedi'u cadw",
     "Register" : "Cofrestru",
     "Email" : "E-bost",
+    "Continue" : "Continue",
     "Full name" : "Enw llawn",
     "Phone number" : "Rhif ffôn",
     "Password" : "Cyfrinair",

@@ -53,7 +53,7 @@
     "User settings" : "Paràmetres de l'usuari",
     "Force email as login name" : "Força el correu electrònic com a nom d'inici de sessió",
     "Login name policy" : "Política del nom d'inici de sessió",
-    "Regular expression to validate login names" : "Expressió regular per validar els noms d'inici de sessió",
+    "Regular expression to validate login names" : "Expressió regular per a validar els noms d'inici de sessió",
     "If configured, login names will be validated through the regular expression. If the validation fails the user is prompted with a generic error. Make sure your regex is working correctly." : "Si està configurat, els noms d'inici de sessió es validaran a través de l'expressió regular. Si la validació falla, es mostrarà a l'usuari un error genèric. Assegureu-vos que el regex funcioni correctament.",
     "Show full name field" : "Mostra el camp de nom complet",
     "Enforce full name field" : "Requereix el camp de nom complet",

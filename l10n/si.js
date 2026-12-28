@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "Enable now" : "දැන් සබල කරන්න",
     "Email" : "විද්‍යුත් තැපෑල",
+    "Continue" : "Continue",
     "Full name" : "සම්පූර්ණ නම",
     "Phone number" : "දුරකථන අංකය",
     "Password" : "මුර පදය",

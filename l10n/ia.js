@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "Saved" : "Salveguardate",
     "Email" : "E-posta",
+    "Continue" : "Continue",
     "Full name" : "Nomine complete",
     "Phone number" : "Numero de telephono",
     "Password" : "Contrasigno",
