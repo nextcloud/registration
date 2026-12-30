@@ -26,7 +26,7 @@ OC.L10N.register(
     "A user has already taken this email, maybe you already have an account?" : "Un usuari ja te aquest correu electrònic, potser ja teniu un compte?",
     "You can <a href=\"%s\">log in now</a>." : "Podeu <a href=\"%s\">iniciar sessió ara</a>.",
     "Registration with this email domain is not allowed." : "No es permet el registre amb aquest domini de correu electrònic.",
-    "Please provide a valid display name." : "Proporcioneu un nom de visualització vàlid.",
+    "Please provide a valid display name." : "Proporcioneu un nom visible vàlid.",
     "Please provide a valid login name." : "Proporcioneu un nom d'inici de sessió vàlid.",
     "The login name you have chosen already exists." : "El nom d'inici de sessió que heu triat ja existeix.",
     "The phone number needs to contain the country code." : "El número de telèfon ha de contenir el codi de país.",
